@@ -1,0 +1,5 @@
+ticket = DEMO-17
+purchased = A
+requested = B
+access_change = none
+customer_question = Can I open course B?
